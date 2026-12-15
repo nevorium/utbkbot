@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTBK Dashboard - Import JSON</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-background">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <main class="dashboard-container">
+        <header class="dashboard-header">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <h1>UTBK 2026 Admin Panel</h1>
+            </div>
+            <p class="subtitle">Bypass Discord limit & import soal UTBK secara massal</p>
+        </header>
+
+        <section class="glass-card import-section">
+            <div class="form-group row">
+                <div class="input-col">
+                    <label for="moduleCode">Modul UTBK</label>
+                    <div class="select-wrapper">
+                        <select id="moduleCode" required>
+                            <option value="" disabled selected>Pilih Modul...</option>
+                            <option value="PU">Penalaran Umum (PU)</option>
+                            <option value="PPU">Pengetahuan & Pemahaman Umum (PPU)</option>
+                            <option value="PBM">Pemahaman Bacaan & Menulis (PBM)</option>
+                            <option value="PK">Pengetahuan Kuantitatif (PK)</option>
+                            <option value="LBI">Literasi Bahasa Indonesia (LBI)</option>
+                            <option value="LBE">Literasi Bahasa Inggris (LBE)</option>
+                            <option value="PM">Penalaran Matematika (PM)</option>
+                        </select>
+                        <span class="chevron">▼</span>
+                    </div>
+                </div>
+                
+                <div class="input-col">
+                    <label for="subTopic">Sub-Topik Spesifik</label>
+                    <input type="text" id="subTopic" placeholder="Contoh: Reading Comprehension" />
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="jsonInput">Paste Response JSON AI di Sini</label>
+                <textarea id="jsonInput" placeholder='{"questions": [{"module": "LBE", ...}]}'></textarea>
+                <span class="char-count" id="charCount">0 karakter</span>
+            </div>
+
+            <div class="action-footer">
+                <button type="button" id="formatBtn" class="btn btn-secondary">Rapikan JSON</button>
+                <button type="button" id="submitBtn" class="btn btn-primary">
+                    <span class="btn-text">Import ke Database</span>
+                    <span class="spinner hidden"></span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast Notification Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

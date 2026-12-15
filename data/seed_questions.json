@@ -1,0 +1,388 @@
+[
+  {
+    "module": "PU",
+    "sub_topic": "Penalaran Induktif",
+    "difficulty": 2,
+    "cognitive_level": "C3_Aplikasi",
+    "content": {
+      "question_text": "Berdasarkan data 5 tahun terakhir, setiap kali curah hujan di Kota X melebihi 100mm/hari, selalu terjadi genangan di Jalan Merdeka. Hari ini BMKG mencatat curah hujan 115mm/hari di Kota X. Simpulan yang paling mungkin benar adalah...",
+      "options": {
+        "A": "Jalan Merdeka akan tergenang hari ini.",
+        "B": "Seluruh wilayah Kota X akan banjir.",
+        "C": "Pemerintah belum memperbaiki saluran air.",
+        "D": "Tidak ada genangan di jalan lain selain Jalan Merdeka.",
+        "E": "Curah hujan besok akan menurun."
+      },
+      "correct_answer": "A",
+      "rationalization": "Penalaran induktif: dari pola berulang (hujan >100mm selalu menyebabkan genangan), kita menyimpulkan bahwa hari ini (115mm) kemungkinan besar juga akan terjadi genangan."
+    }
+  },
+  {
+    "module": "PU",
+    "sub_topic": "Penalaran Deduktif",
+    "difficulty": 3,
+    "cognitive_level": "C4_Analisis",
+    "content": {
+      "question_text": "Semua mahasiswa Fakultas Kedokteran wajib mengikuti praktikum anatomi. Budi adalah mahasiswa Fakultas Kedokteran. Kesimpulan yang sah adalah...",
+      "options": {
+        "A": "Budi menyukai praktikum anatomi.",
+        "B": "Budi wajib mengikuti praktikum anatomi.",
+        "C": "Budi sudah lulus praktikum anatomi.",
+        "D": "Budi adalah mahasiswa terbaik di Fakultas Kedokteran.",
+        "E": "Budi akan menjadi dokter."
+      },
+      "correct_answer": "B",
+      "rationalization": "Silogisme deduktif: Premis mayor (semua mahasiswa FK wajib praktikum) + Premis minor (Budi mahasiswa FK) = Kesimpulan (Budi wajib praktikum)."
+    }
+  },
+  {
+    "module": "PU",
+    "sub_topic": "Penalaran Kuantitatif",
+    "difficulty": 2,
+    "cognitive_level": "C3_Aplikasi",
+    "content": {
+      "question_text": "Sebuah toko memberikan diskon 20% untuk semua produk. Jika harga asli sebuah tas adalah Rp250.000, berapakah harga yang harus dibayar setelah diskon?",
+      "options": {
+        "A": "Rp200.000",
+        "B": "Rp225.000",
+        "C": "Rp210.000",
+        "D": "Rp190.000",
+        "E": "Rp230.000"
+      },
+      "correct_answer": "A",
+      "rationalization": "Diskon 20% dari 250.000 = 0,2 × 250.000 = 50.000. Harga bayar = 250.000 - 50.000 = Rp200.000."
+    }
+  },
+  {
+    "module": "PPU",
+    "sub_topic": "Makna Kata",
+    "difficulty": 3,
+    "cognitive_level": "C2_Pemahaman",
+    "content": {
+      "question_text": "Kata 'mengkooptasi' dalam kalimat 'Perusahaan teknologi besar seringkali mengkooptasi inovasi startup kecil untuk menghilangkan kompetisi' memiliki makna...",
+      "options": {
+        "A": "Menghancurkan dengan kekuatan",
+        "B": "Membeli dengan harga murah",
+        "C": "Menyerap atau mengambil alih untuk melemahkan perlawanan",
+        "D": "Membiarkan tumbuh mandiri",
+        "E": "Menyalin secara ilegal tanpa izin"
+      },
+      "correct_answer": "C",
+      "rationalization": "Kooptasi (KBBI): proses penerimaan unsur baru dalam organisasi untuk menghindari goncangan, atau mengambil alih kompetitor dengan menyerapnya ke dalam sistem."
+    }
+  },
+  {
+    "module": "PPU",
+    "sub_topic": "Inti Bacaan",
+    "difficulty": 3,
+    "cognitive_level": "C4_Analisis",
+    "content": {
+      "passage_text": "Indonesia merupakan negara kepulauan terbesar di dunia dengan lebih dari 17.000 pulau. Keanekaragaman hayati Indonesia termasuk yang tertinggi di dunia. Namun, laju deforestasi yang tinggi mengancam keberlangsungan ekosistem hutan tropis. Pemerintah telah mencanangkan program rehabilitasi hutan, tetapi implementasinya masih menghadapi berbagai tantangan.",
+      "question_text": "Inti bacaan di atas adalah...",
+      "options": {
+        "A": "Indonesia adalah negara kepulauan terbesar.",
+        "B": "Keanekaragaman hayati Indonesia sangat tinggi.",
+        "C": "Deforestasi mengancam ekosistem tetapi program rehabilitasi belum optimal.",
+        "D": "Pemerintah telah berhasil merehabilitasi hutan.",
+        "E": "Indonesia memiliki 17.000 pulau."
+      },
+      "correct_answer": "C",
+      "rationalization": "Bacaan membahas ancaman deforestasi terhadap kekayaan hayati Indonesia dan tantangan rehabilitasi, menjadikan opsi C sebagai rangkuman paling komprehensif."
+    }
+  },
+  {
+    "module": "PPU",
+    "sub_topic": "Sikap Penulis",
+    "difficulty": 4,
+    "cognitive_level": "C5_Evaluasi",
+    "content": {
+      "passage_text": "Sementara banyak pihak merayakan kemajuan teknologi digital sebagai revolusi pendidikan, kita tidak boleh menutup mata terhadap fakta bahwa akses internet masih sangat timpang di Indonesia. Siswa di perkotaan menikmati koneksi cepat, sedangkan rekan mereka di pelosok pedesaan bahkan kesulitan mendapat sinyal telepon. Tanpa pemerataan infrastruktur, 'revolusi digital' hanyalah slogan kosong yang memperlebar jurang ketimpangan.",
+      "question_text": "Sikap penulis terhadap revolusi digital dalam pendidikan adalah...",
+      "options": {
+        "A": "Mendukung sepenuhnya dan optimis.",
+        "B": "Menolak dengan tegas dan pesimistis total.",
+        "C": "Kritis—mengakui potensi tetapi menyoroti ketimpangan akses.",
+        "D": "Netral tanpa memberikan pendapat.",
+        "E": "Tidak peduli terhadap isu pendidikan digital."
+      },
+      "correct_answer": "C",
+      "rationalization": "Penulis tidak menolak revolusi digital secara total, tetapi mengkritik ketimpangan akses. Frasa 'slogan kosong' menunjukkan sikap kritis, bukan penolakan mentah."
+    }
+  },
+  {
+    "module": "PBM",
+    "sub_topic": "Ejaan Tanda Baca",
+    "difficulty": 4,
+    "cognitive_level": "C4_Analisis",
+    "content": {
+      "question_text": "Manakah kalimat yang menggunakan tanda koma (,) secara KELIRU menurut EYD Edisi V?",
+      "options": {
+        "A": "Oleh karena itu, kita harus menjaga kelestarian lingkungan.",
+        "B": "Buku ini sangat tebal, sehingga ia butuh waktu sebulan untuk membacanya.",
+        "C": "Andi, siswa teladan itu, menerima beasiswa penuh.",
+        "D": "Dia ingin datang, tetapi keretanya terlambat.",
+        "E": "Saya akan membeli kertas, pena, dan tinta."
+      },
+      "correct_answer": "B",
+      "rationalization": "Tanda koma tidak digunakan sebelum konjungsi subordinatif 'sehingga' yang menghubungkan anak kalimat akibat ke induk kalimat."
+    }
+  },
+  {
+    "module": "PBM",
+    "sub_topic": "Konjungsi",
+    "difficulty": 3,
+    "cognitive_level": "C3_Aplikasi",
+    "content": {
+      "question_text": "Konjungsi yang tepat untuk melengkapi kalimat berikut adalah: 'Ia tetap berangkat ke sekolah ____ hujan turun sangat lebat.'",
+      "options": {
+        "A": "karena",
+        "B": "sehingga",
+        "C": "meskipun",
+        "D": "agar",
+        "E": "kemudian"
+      },
+      "correct_answer": "C",
+      "rationalization": "Kalimat menunjukkan hubungan konsesif (pertentangan): tetap berangkat meski ada halangan (hujan). Konjungsi yang tepat adalah 'meskipun'."
+    }
+  },
+  {
+    "module": "PBM",
+    "sub_topic": "Afiksasi",
+    "difficulty": 2,
+    "cognitive_level": "C2_Pemahaman",
+    "content": {
+      "question_text": "Kata 'ketidakadilan' memiliki struktur morfologis...",
+      "options": {
+        "A": "ke- + tidak + adil + -an",
+        "B": "ke- + tidak + adilan",
+        "C": "ketidak- + adil + -an",
+        "D": "ke-...-an + tidak + adil (konfiks pada kata dasar 'ketidakadilan')",
+        "E": "ke-...-an + ketidakadil"
+      },
+      "correct_answer": "A",
+      "rationalization": "Proses pembentukan: 'adil' → 'keadilan' (konfiks ke-...-an) → 'ketidakadilan' (prefiks ketidak- pada keadilan). Atau bisa dianalisis sebagai ke- + tidak + adil + -an secara berurutan."
+    }
+  },
+  {
+    "module": "PK",
+    "sub_topic": "Aljabar",
+    "difficulty": 4,
+    "cognitive_level": "C3_Aplikasi",
+    "content": {
+      "question_text": "Jika 2^(x+2) + 2^x = 40, berapakah nilai x² + 1?",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "17",
+        "D": "26",
+        "E": "5"
+      },
+      "correct_answer": "B",
+      "rationalization": "2^x(2² + 1) = 40 → 2^x(5) = 40 → 2^x = 8 → x = 3. Maka x² + 1 = 9 + 1 = 10."
+    }
+  },
+  {
+    "module": "PK",
+    "sub_topic": "Statistika",
+    "difficulty": 3,
+    "cognitive_level": "C3_Aplikasi",
+    "content": {
+      "question_text": "Nilai rata-rata ujian 30 siswa adalah 75. Jika nilai seorang siswa yang semula tercatat 60 dikoreksi menjadi 90, rata-rata yang benar adalah...",
+      "options": {
+        "A": "75",
+        "B": "76",
+        "C": "77",
+        "D": "78",
+        "E": "80"
+      },
+      "correct_answer": "B",
+      "rationalization": "Total awal = 30 × 75 = 2250. Koreksi = 2250 - 60 + 90 = 2280. Rata-rata baru = 2280/30 = 76."
+    }
+  },
+  {
+    "module": "PK",
+    "sub_topic": "Geometri",
+    "difficulty": 3,
+    "cognitive_level": "C3_Aplikasi",
+    "content": {
+      "question_text": "Sebuah lingkaran memiliki jari-jari 7 cm. Berapakah luas lingkaran tersebut? (π = 22/7)",
+      "options": {
+        "A": "44 cm²",
+        "B": "154 cm²",
+        "C": "308 cm²",
+        "D": "77 cm²",
+        "E": "198 cm²"
+      },
+      "correct_answer": "B",
+      "rationalization": "Luas = π × r² = 22/7 × 7² = 22/7 × 49 = 22 × 7 = 154 cm²."
+    }
+  },
+  {
+    "module": "LBI",
+    "sub_topic": "Pemahaman Isi Teks",
+    "difficulty": 3,
+    "cognitive_level": "C4_Analisis",
+    "content": {
+      "passage_text": "Penggunaan kecerdasan buatan (AI) di bidang medis menjanjikan efisiensi diagnostik. AI mampu mendeteksi pola anomali pada hasil rontgen dengan kecepatan yang mustahil disaingi manusia. Namun, ketergantungan absolut pada AI berisiko menghilangkan intuisi medis dokter, yang seringkali menjadi penentu dalam kasus penyakit langka di mana data historis AI sangat terbatas. Oleh sebab itu, AI sebaiknya dikonstruksikan sebagai 'asisten pintar', bukan pengganti keputusan klinis final.",
+      "question_text": "Apa gagasan utama yang ingin disampaikan oleh penulis dalam paragraf tersebut?",
+      "options": {
+        "A": "Kecepatan AI dalam mendeteksi anomali pada foto rontgen.",
+        "B": "AI akan segera menggantikan intuisi medis para dokter spesialis.",
+        "C": "Pentingnya memadukan efisiensi AI dengan intuisi dokter sebagai pemutus akhir.",
+        "D": "Bahaya penggunaan teknologi buatan dalam ranah medis klinis.",
+        "E": "Kekurangan data historis yang menghambat perkembangan AI medis."
+      },
+      "correct_answer": "C",
+      "rationalization": "Penulis mengakui keunggulan AI (efisiensi) namun mensyaratkan posisinya hanya sebagai asisten agar intuisi medis manusia tidak hilang."
+    }
+  },
+  {
+    "module": "LBI",
+    "sub_topic": "Inferensi & Simpulan",
+    "difficulty": 4,
+    "cognitive_level": "C4_Analisis",
+    "content": {
+      "passage_text": "Jumlah sampah plastik yang masuk ke laut Indonesia diperkirakan mencapai 1,29 juta ton per tahun. Meskipun pemerintah telah mencanangkan pengurangan 70% sampah plastik laut pada 2025, realisasi program daur ulang masih jauh di bawah target. Industri kemasan plastik terus tumbuh pesat karena biaya produksinya yang murah dan permintaannya yang tinggi.",
+      "question_text": "Berdasarkan teks di atas, simpulan yang paling tepat adalah...",
+      "options": {
+        "A": "Indonesia berhasil mengurangi sampah plastik sebesar 70%.",
+        "B": "Industri kemasan plastik akan segera beralih ke bahan ramah lingkungan.",
+        "C": "Target pengurangan sampah plastik sulit tercapai tanpa regulasi industri kemasan.",
+        "D": "Daur ulang adalah satu-satunya solusi mengatasi sampah plastik laut.",
+        "E": "Pemerintah tidak memiliki program penanganan sampah plastik."
+      },
+      "correct_answer": "C",
+      "rationalization": "Teks menunjukkan gap antara target pemerintah vs realisasi, ditambah pertumbuhan industri plastik. Simpulannya: tanpa regulasi industri, target sulit tercapai."
+    }
+  },
+  {
+    "module": "LBI",
+    "sub_topic": "Evaluasi Argumen",
+    "difficulty": 5,
+    "cognitive_level": "C5_Evaluasi",
+    "content": {
+      "passage_text": "Beberapa pakar berpendapat bahwa sistem ujian nasional standar justru menghambat kreativitas siswa karena mendorong pola belajar menghafal. Di sisi lain, pendukung ujian standar berargumen bahwa tanpa tolok ukur objektif, kualitas pendidikan antar daerah tidak bisa dibandingkan. Sebuah studi tahun 2024 menunjukkan bahwa negara-negara yang menggabungkan asesmen portofolio dengan ujian standar mencatat peningkatan kemampuan berpikir kritis siswanya sebesar 23%.",
+      "question_text": "Pernyataan yang paling melemahkan argumen pendukung ujian standar adalah...",
+      "options": {
+        "A": "Ujian standar memudahkan pemerintah dalam mengalokasikan anggaran pendidikan.",
+        "B": "Asesmen portofolio terbukti lebih andal sebagai tolok ukur komparatif kualitas pendidikan lintas daerah.",
+        "C": "Tidak semua daerah memiliki kemampuan mencetak soal ujian yang berkualitas.",
+        "D": "Ujian standar memberikan rasa keadilan bagi seluruh siswa di Indonesia.",
+        "E": "Banyak siswa yang berhasil meraih prestasi tinggi berkat persiapan ujian nasional."
+      },
+      "correct_answer": "B",
+      "rationalization": "Argumen pendukung: perlu tolok ukur objektif antar daerah. Jika asesmen portofolio bisa melakukan hal yang sama (tolok ukur komparatif), argumen mereka kehilangan landasannya."
+    }
+  },
+  {
+    "module": "LBE",
+    "sub_topic": "Inference",
+    "difficulty": 5,
+    "cognitive_level": "C5_Evaluasi",
+    "content": {
+      "passage_text": "The rapid gentrification of the historic downtown area has been met with polarized reactions. City officials hail the influx of boutique cafes and luxury apartments as an economic renaissance that dramatically boosts local tax revenues. Long-time residents, however, point to the skyrocketing property taxes and vanishing affordable grocers as a creeping eviction notice. While the streets are undeniably cleaner and safer, the cultural soul that originally made the district vibrant seems to be quietly eroding.",
+      "question_text": "What can be inferred about the author's stance on the gentrification of the downtown area?",
+      "options": {
+        "A": "They enthusiastically support it due to the increase in city tax revenue.",
+        "B": "They completely oppose it as it brings no tangible benefits to the area.",
+        "C": "They are indifferent, merely presenting objective data without opinion.",
+        "D": "They acknowledge its economic benefits but lament the loss of cultural authenticity and affordability.",
+        "E": "They believe that long-time residents should adapt to the changes or move out."
+      },
+      "correct_answer": "D",
+      "rationalization": "The author presents both sides but closes with a reflective, slightly melancholic tone ('cultural soul... quietly eroding'), indicating acknowledgment of benefits mixed with lament."
+    }
+  },
+  {
+    "module": "LBE",
+    "sub_topic": "Main Idea & Topic",
+    "difficulty": 3,
+    "cognitive_level": "C2_Pemahaman",
+    "content": {
+      "passage_text": "Climate change is no longer a distant threat. Rising global temperatures have already begun to alter weather patterns, leading to more frequent droughts, floods, and wildfires. Scientists warn that without immediate and drastic reductions in greenhouse gas emissions, the consequences will be irreversible within the next few decades. The Paris Agreement set ambitious targets, but many nations are falling short of their pledges.",
+      "question_text": "What is the main idea of the passage?",
+      "options": {
+        "A": "The Paris Agreement has successfully reduced greenhouse gas emissions.",
+        "B": "Climate change is an urgent crisis requiring immediate action, yet global response is insufficient.",
+        "C": "Droughts and floods are natural phenomena unrelated to human activity.",
+        "D": "Scientists are overly pessimistic about climate change predictions.",
+        "E": "Rising temperatures only affect developing countries."
+      },
+      "correct_answer": "B",
+      "rationalization": "The passage emphasizes urgency ('no longer a distant threat', 'immediate and drastic reductions') while noting insufficient global response ('falling short of pledges')."
+    }
+  },
+  {
+    "module": "LBE",
+    "sub_topic": "Vocabulary in Context",
+    "difficulty": 3,
+    "cognitive_level": "C2_Pemahaman",
+    "content": {
+      "passage_text": "The negotiation between the two companies was protracted, stretching over several months with neither side willing to make significant concessions. Eventually, a mediator was brought in to help bridge the gap.",
+      "question_text": "In the passage, the word 'protracted' most closely means...",
+      "options": {
+        "A": "shortened",
+        "B": "productive",
+        "C": "prolonged",
+        "D": "controversial",
+        "E": "secret"
+      },
+      "correct_answer": "C",
+      "rationalization": "Context clue: 'stretching over several months' directly supports 'protracted' meaning prolonged or extended in duration."
+    }
+  },
+  {
+    "module": "PM",
+    "sub_topic": "Aljabar Kontekstual",
+    "difficulty": 4,
+    "cognitive_level": "C4_Analisis",
+    "content": {
+      "question_text": "Sebuah perusahaan taksi memberlakukan tarif awal Rp8.000 dan tarif Rp5.000 per kilometer. Jika penumpang membawa uang Rp45.000 dan perlu memberikan tips minimal Rp2.000, berapakah jarak maksimal yang dapat ditempuh?",
+      "options": {
+        "A": "6 km",
+        "B": "7 km",
+        "C": "7,4 km",
+        "D": "8 km",
+        "E": "9 km"
+      },
+      "correct_answer": "B",
+      "rationalization": "Uang untuk ongkos = 45.000 - 2.000 = 43.000. Persamaan: 8.000 + 5.000x ≤ 43.000 → 5.000x ≤ 35.000 → x ≤ 7 km."
+    }
+  },
+  {
+    "module": "PM",
+    "sub_topic": "Statistika & Analisis Data",
+    "difficulty": 3,
+    "cognitive_level": "C3_Aplikasi",
+    "content": {
+      "question_text": "Suhu harian (°C) suatu kota selama 5 hari: 28, 30, 32, 29, 31. Berapakah rata-rata dan median suhu kota tersebut?",
+      "options": {
+        "A": "Rata-rata 30°C, Median 30°C",
+        "B": "Rata-rata 30°C, Median 31°C",
+        "C": "Rata-rata 31°C, Median 30°C",
+        "D": "Rata-rata 29°C, Median 30°C",
+        "E": "Rata-rata 30°C, Median 29°C"
+      },
+      "correct_answer": "A",
+      "rationalization": "Rata-rata = (28+30+32+29+31)/5 = 150/5 = 30°C. Urutan: 28,29,30,31,32 → Median = 30°C."
+    }
+  },
+  {
+    "module": "PM",
+    "sub_topic": "Peluang & Kombinatorika",
+    "difficulty": 4,
+    "cognitive_level": "C3_Aplikasi",
+    "content": {
+      "question_text": "Dari 5 buku matematika dan 3 buku fisika, akan dipilih 2 buku matematika dan 1 buku fisika. Banyaknya cara memilih adalah...",
+      "options": {
+        "A": "15",
+        "B": "30",
+        "C": "20",
+        "D": "60",
+        "E": "10"
+      },
+      "correct_answer": "B",
+      "rationalization": "C(5,2) × C(3,1) = 10 × 3 = 30 cara."
+    }
+  }
+]
